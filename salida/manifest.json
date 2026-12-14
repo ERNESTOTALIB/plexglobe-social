@@ -1,7 +1,7 @@
 [
   {
-    "id": "S1-L",
-    "semana": 1,
+    "id": "S3-L",
+    "semana": 3,
     "dia": "lunes",
     "idioma": "en+es",
     "alternativa": false,
@@ -10,23 +10,23 @@
     "plantilla": "D",
     "medida": "1080×1350",
     "diapositivas": 5,
-    "imagen_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-L_4x5.jpg",
+    "imagen_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-L_4x5.jpg",
     "imagenes": [
-      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-L_4x5.jpg",
-      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-L-2_4x5.jpg",
-      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-L-3_4x5.jpg",
-      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-L-4_4x5.jpg",
-      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-L-5_4x5.jpg"
+      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-L_4x5.jpg",
+      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-L-2_4x5.jpg",
+      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-L-3_4x5.jpg",
+      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-L-4_4x5.jpg",
+      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-L-5_4x5.jpg"
     ],
     "video_url": null,
-    "caption": "If your site takes more than 3 seconds to load, half your visitors are already gone.\n\n1. Slow\n2. Broken on mobile\n3. Invisible on Google\n\nAll three are fixable. And all three cost you money until they are.\n\nFree audit at plexglobe.com\n\n— — —\n\nSi tu web tarda más de 3 segundos en cargar, la mitad de la gente ya se fue.\n\n1. Lenta\n2. No se ve bien en móvil\n3. Invisible en Google\n\nLas tres se arreglan. Y las tres cuestan dinero mientras no lo hagas.\n\nAuditoría gratis en plexglobe.com\n\n#WebDesignMiami #DiseñoWebMiami #MiamiSmallBusiness #SmallBusinessMiami #MiamiEntrepreneur",
+    "caption": "Uncompressed images are the number one cause of slow websites. Number two is the pile of plugins you installed and never used.\n\nNeither one needs a rebuild to fix.\n\n— — —\n\nLas imágenes sin comprimir son la causa número uno de webs lentas. La número dos son los plugins que instalaste y nunca usaste.\n\nNinguna de las dos necesita rehacer la web para arreglarse.\n\n#WebDesignMiami #DiseñoWebMiami #MiamiSmallBusiness #SmallBusinessMiami #MiamiEntrepreneur",
     "aprobado": "",
     "publicado_ig": "",
     "publicado_fb": ""
   },
   {
-    "id": "S1-M",
-    "semana": 1,
+    "id": "S3-M",
+    "semana": 3,
     "dia": "martes",
     "idioma": "en+es",
     "alternativa": false,
@@ -35,19 +35,19 @@
     "plantilla": "STORY",
     "medida": "1080×1920",
     "diapositivas": 1,
-    "imagen_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-M_9x16.jpg",
+    "imagen_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-M_9x16.jpg",
     "imagenes": [
-      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-M_9x16.jpg"
+      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-M_9x16.jpg"
     ],
-    "video_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/REEL-P-S1-M_9x16.mp4",
-    "caption": "A website isn't a page. It's a system: design, content, SEO and speed all pulling the same way.\n\nWhen one piece fails, you feel it in sales.\n\n— — —\n\nUna web no es una página. Es un sistema: diseño, contenido, SEO y velocidad tirando en la misma dirección.\n\nCuando una pieza falla, se nota en las ventas.\n\n#WebDesignMiami #DiseñoWebMiami #MiamiSmallBusiness #MiamiBusiness #Plexglobe",
+    "video_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/REEL-P-S3-M_9x16.mp4",
+    "caption": "GEO: optimizing so AI models mention you when someone asks them about your industry.\n\nIt takes structured content, clean data and real authority. No shortcut, but there's an edge for whoever starts now.\n\n— — —\n\nGEO: optimizar para que los modelos de IA te mencionen cuando alguien les pregunta por tu sector.\n\nRequiere contenido estructurado, datos claros y autoridad real. No hay atajo, pero hay ventaja para quien empiece ya.\n\n#SEOMiami #LocalSEOMiami #WebDesignMiami #DiseñoWebMiami #MiamiSmallBusiness",
     "aprobado": "",
     "publicado_ig": "",
     "publicado_fb": ""
   },
   {
-    "id": "S1-X",
-    "semana": 1,
+    "id": "S3-X",
+    "semana": 3,
     "dia": "miércoles",
     "idioma": "en+es",
     "alternativa": false,
@@ -56,19 +56,19 @@
     "plantilla": "F",
     "medida": "1080×1350",
     "diapositivas": 1,
-    "imagen_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-X_4x5.jpg",
+    "imagen_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-X_4x5.jpg",
     "imagenes": [
-      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-X_4x5.jpg"
+      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-X_4x5.jpg"
     ],
-    "video_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/REEL-P-S1-X_9x16.mp4",
-    "caption": "We audited six salon and beauty websites in Miami this July.\n\nAverage score: 68 out of 100. Best was 76. Worst was 52.\n\nNot one hit 80. And these aren't careless businesses — they have great reviews, loyal clients and genuinely good work.\n\nThe business is never the problem. The website quietly fell behind, and nobody told them.\n\nFree audit of yours at plexglobe.com\n\n— — —\n\nAuditamos seis webs de salones y centros de belleza de Miami en julio.\n\nNota media: 68 sobre 100. La mejor sacó 76. La peor, 52.\n\nNinguna llegó al notable. Y no eran negocios pequeños ni descuidados: tienen buenas reseñas, clientela fiel y trabajo excelente.\n\nEl problema nunca es el negocio. Es que la web se quedó atrás y nadie se lo dijo.\n\nAuditoría gratis de la tuya en plexglobe.com\n\n#WebDesignMiami #DiseñoWebMiami #MiamiSmallBusiness #SmallBusinessMiami #MiamiEntrepreneur",
+    "video_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/REEL-P-S3-X_9x16.mp4",
+    "caption": "Twenty findings across six websites: nine high severity, six medium, five low.\n\nOver three problems per site.\n\nThe striking part isn't the count. It's that not one of them was expensive to fix. None needed a rebuild. Most were an afternoon's work.\n\nThey'd been sitting there for years because nobody had looked.\n\n— — —\n\nVeinte hallazgos en seis webs: nueve graves, seis medios, cinco leves.\n\nUna media de más de tres problemas por sitio.\n\nLo llamativo no es la cantidad. Es que ni uno solo era caro de arreglar. Ninguno requería rehacer la web entera. La mayoría se resolvía en una tarde.\n\nLlevaban años ahí porque nadie había mirado.\n\n#WebDesignMiami #DiseñoWebMiami #MiamiSmallBusiness #SmallBusinessMiami #MiamiEntrepreneur",
     "aprobado": "",
     "publicado_ig": "",
     "publicado_fb": ""
   },
   {
-    "id": "S1-J",
-    "semana": 1,
+    "id": "S3-J",
+    "semana": 3,
     "dia": "jueves",
     "idioma": "en+es",
     "alternativa": false,
@@ -77,19 +77,19 @@
     "plantilla": "A",
     "medida": "1080×1350",
     "diapositivas": 1,
-    "imagen_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-J_4x5.jpg",
+    "imagen_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-J_4x5.jpg",
     "imagenes": [
-      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-J_4x5.jpg"
+      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-J_4x5.jpg"
     ],
-    "video_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/REEL-P-S1-J_9x16.mp4",
-    "caption": "We don't build pretty websites. We build sites that do something: bookings, calls, forms, sales.\n\nIf your site has no measurable goal, it's an expensive brochure.\n\nplexglobe.com\n\n— — —\n\nNo hacemos webs bonitas. Hacemos webs que hacen algo: reservas, llamadas, formularios, ventas.\n\nSi tu web no tiene un objetivo medible, es un folleto caro.\n\nplexglobe.com\n\n#WebDesignMiami #DiseñoWebMiami #MiamiSmallBusiness #MiamiBusiness #Plexglobe",
+    "video_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/REEL-P-S3-J_9x16.mp4",
+    "caption": "The problem with splitting your website across three vendors is that when something breaks, none of them owns it.\n\nEN/ES · MIAMI → GLOBAL\n\n— — —\n\nEl problema de repartir la web entre tres proveedores es que cuando algo falla, ninguno es el responsable.\n\nES/EN · trabajamos desde EE.UU. hacia mercado global.\n\n#WebDesignMiami #DiseñoWebMiami #MiamiSmallBusiness #MiamiBusiness #Plexglobe",
     "aprobado": "",
     "publicado_ig": "",
     "publicado_fb": ""
   },
   {
-    "id": "S1-V",
-    "semana": 1,
+    "id": "S3-V",
+    "semana": 3,
     "dia": "viernes",
     "idioma": "en+es",
     "alternativa": false,
@@ -98,19 +98,19 @@
     "plantilla": "STORY",
     "medida": "1080×1920",
     "diapositivas": 1,
-    "imagen_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-V_9x16.jpg",
+    "imagen_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-V_9x16.jpg",
     "imagenes": [
-      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-V_9x16.jpg"
+      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-V_9x16.jpg"
     ],
-    "video_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/REEL-P-S1-V_9x16.mp4",
-    "caption": "Four phases, none of them skipped:\n\nDISCOVER — what you sell and who buys it\nDESIGN — how it looks and how it moves\nBUILD — fast, mobile, indexable\nMAINTAIN — because a site left alone rots\n\nMost agencies drop you after the third.\n\n— — —\n\nCuatro fases, sin saltarse ninguna:\n\nDESCUBRIR — qué vendes y a quién\nDISEÑAR — cómo se ve y cómo se navega\nCONSTRUIR — rápido, en móvil, indexable\nCUIDAR — porque una web sin mantenimiento se pudre\n\nLa mayoría de las agencias te dejan en la tercera.\n\n#WebDesignMiami #DiseñoWebMiami #MiamiSmallBusiness #MiamiBusiness #Plexglobe",
+    "video_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/REEL-P-S3-V_9x16.mp4",
+    "caption": "Structure, content, design, development, SEO and maintenance. Six connected pieces.\n\nHire one of them and don't expect the result of all six.\n\n— — —\n\nEstructura, contenido, diseño, desarrollo, SEO y mantenimiento. Seis piezas conectadas.\n\nSi contratas solo una, no esperes el resultado de las seis.\n\n#WebDesignMiami #DiseñoWebMiami #MiamiSmallBusiness #MiamiBusiness #Plexglobe",
     "aprobado": "",
     "publicado_ig": "",
     "publicado_fb": ""
   },
   {
-    "id": "S1-S",
-    "semana": 1,
+    "id": "S3-S",
+    "semana": 3,
     "dia": "sábado",
     "idioma": "en+es",
     "alternativa": false,
@@ -119,19 +119,19 @@
     "plantilla": "F",
     "medida": "1080×1350",
     "diapositivas": 1,
-    "imagen_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-S_4x5.jpg",
+    "imagen_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-S_4x5.jpg",
     "imagenes": [
-      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-S_4x5.jpg"
+      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-S_4x5.jpg"
     ],
-    "video_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/REEL-P-S1-S_9x16.mp4",
-    "caption": "We tell you what's broken and how to fix it. No cost, no strings, no 45-minute sales call.\n\nDM us \"AUDIT\" and we'll send the analysis.\n\nEN/ES · MIAMI → GLOBAL\n\n— — —\n\nTe decimos qué falla y cómo arreglarlo. Sin coste, sin compromiso, sin llamada de ventas de 45 minutos.\n\nEscríbenos «AUDIT» por DM y te mandamos el análisis.\n\nES/EN · EE.UU. → global\n\n#WebDesignMiami #DiseñoWebMiami #MiamiSmallBusiness #SmallBusinessMiami #MiamiEntrepreneur",
+    "video_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/REEL-P-S3-S_9x16.mp4",
+    "caption": "We'll tell you for free. And if it's fine, we'll tell you that too.\n\n— — —\n\nTe lo decimos gratis. Y si está bien, también te lo decimos.\n\n#WebDesignMiami #DiseñoWebMiami #MiamiSmallBusiness #SmallBusinessMiami #MiamiEntrepreneur",
     "aprobado": "",
     "publicado_ig": "",
     "publicado_fb": ""
   },
   {
-    "id": "S1-D",
-    "semana": 1,
+    "id": "S3-D",
+    "semana": 3,
     "dia": "domingo",
     "idioma": "en+es",
     "alternativa": false,
@@ -140,33 +140,12 @@
     "plantilla": "STORY",
     "medida": "1080×1920",
     "diapositivas": 1,
-    "imagen_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-D_9x16.jpg",
+    "imagen_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-D_9x16.jpg",
     "imagenes": [
-      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-D_9x16.jpg"
+      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S3-D_9x16.jpg"
     ],
-    "video_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/REEL-P-S1-D_9x16.mp4",
-    "caption": "Yes / No idea. The second answer is the common one, and it's the one that costs money.\n\n— — —\n\nSí / Ni idea. La segunda respuesta es la más común, y es la que cuesta dinero.\n\n#WebDesignMiami #DiseñoWebMiami #MiamiSmallBusiness #MiamiBusiness #Plexglobe",
-    "aprobado": "",
-    "publicado_ig": "",
-    "publicado_fb": ""
-  },
-  {
-    "id": "S1-A",
-    "semana": 1,
-    "dia": "martes",
-    "idioma": "en+es",
-    "alternativa": false,
-    "serie": "",
-    "formato": "Post",
-    "plantilla": "F",
-    "medida": "1080×1350",
-    "diapositivas": 1,
-    "imagen_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-A_4x5.jpg",
-    "imagenes": [
-      "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/S1-A_4x5.jpg"
-    ],
-    "video_url": null,
-    "caption": "We scored six Miami businesses on the same six checks. Average: 68 out of 100.\n\nPage speed, mobile, search and AI visibility, trust signals, messaging, conversion.\n\nNot one of the problems we found was expensive to fix. They had just been sitting there for years because nobody had looked.\n\nWant yours? DM «AUDIT» and we run it. No cost, no sales call.\n\n— — —\n\nPuntuamos seis negocios de Miami con las mismas seis pruebas. Media: 68 sobre 100.\n\nVelocidad, móvil, visibilidad en buscadores y en IA, señales de confianza, mensaje y conversión.\n\nNinguno de los fallos que encontramos era caro de arreglar. Llevaban años ahí porque nadie había mirado.\n\n¿Quieres la tuya? Escribe «AUDIT» por DM y te la hacemos. Sin coste y sin llamada de ventas.\n\n#WebDesignMiami #DiseñoWebMiami #MiamiSmallBusiness #SmallBusinessMiami #MiamiEntrepreneur",
+    "video_url": "https://raw.githubusercontent.com/ERNESTOTALIB/plexglobe-social/main/salida/REEL-P-S3-D_9x16.mp4",
+    "caption": "Free audit, no strings, in English or Spanish.\n\n— — —\n\nAuditoría gratis, sin compromiso, en español o inglés.\n\n#WebDesignMiami #DiseñoWebMiami #MiamiSmallBusiness #MiamiBusiness #Plexglobe",
     "aprobado": "",
     "publicado_ig": "",
     "publicado_fb": ""
